@@ -1,7 +1,7 @@
 # GDIM 31 Final: 2D
 ## Devlogs
 ### Milestone 1
-TODO.
+One technical problem I had was getting my player to stop falling through the ground. I checked the Rigidbody2D and Collider2D components on my player and ground and tried adjusting the collision settings in Unity. I also checked my Tilemap Collider 2D. I tried different settings to figure out what was causing the problem. This taught me to check both the components in Unity and my code when debugging.
 
 ### Milestone 2
 TODO.
@@ -9,7 +9,8 @@ TODO.
 ## Playtesting Reports
 ### Milestone 1
 #### Report 1
-TODO.
+https://tra1026.itch.io/final2d-milestone1
+I played this game and everything worked really well. The movement and gameplay were smooth, and the objectives were easy to understand. I also liked how the game was put together because it made the experience enjoyable. I didn't notice any major problems while playing.
 
 #### Report 2
 TODO.
