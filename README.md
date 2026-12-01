@@ -13,7 +13,8 @@ https://tra1026.itch.io/final2d-milestone1
 I played this game and everything worked really well. The movement and gameplay were smooth, and the objectives were easy to understand. I also liked how the game was put together because it made the experience enjoyable. I didn't notice any major problems while playing.
 
 #### Report 2
-TODO.
+https://demippp.itch.io/demis-final-milestone-1
+I enjoyed the colorful room and clear HUD; the timer ran down to zero and the end screen appeared with a reload button. I found two issues: the kick action did not show a kick animation, and the cat overlapped the tall cabinet while moving right. I didn’t test item scoring or sound effects in this playthrough.
 
 ### Milestone 2
 #### Report 1
