@@ -11,7 +11,6 @@ public class GameOverUI : MonoBehaviour
     [SerializeField] private TMP_Text _rareText;
     [SerializeField] private TMP_Text _finalText;
 
-    private string _itemString = "Final score: ";
 
     // ------------------------------------------------------------------------
     public void Activate(int commonPoints, int uncommonPoints, int rarePoints, int finalPoints)
@@ -19,10 +18,10 @@ public class GameOverUI : MonoBehaviour
         gameObject.SetActive(true);
 
         // Update the points text with the final scores.
-        _commonText.text = _itemString + commonPoints;
-        _uncommonText.text = _itemString + uncommonPoints;
-        _rareText.text = _itemString + rarePoints;
-        _finalText.text = _itemString + finalPoints;
+        _commonText.text = "Common items: " + commonPoints;
+        _uncommonText.text = "Uncommon items: " + uncommonPoints;
+        _rareText.text = "Rare items: " + rarePoints;
+        _finalText.text = "Final score: " + finalPoints;
     }
 
     // ------------------------------------------------------------------------

@@ -9,6 +9,10 @@ public class GameController : MonoBehaviour
     [SerializeField] private GameOverUI _gameOverUI;
     [SerializeField] private Player _player;
     [SerializeField] private float _maxTimeSeconds;
+    [SerializeField] private AudioClip _backgroundMusic;
+    [SerializeField, Range(0f, 1f)] private float _musicVolume = 0.35f;
+
+    private AudioSource _musicSource;
     // Add a member variable that's a LIST (or ARRAY) of all of the objects
     //      that the player is required to kick.
     // This variable should be editable from the inspector.
@@ -24,6 +28,16 @@ public class GameController : MonoBehaviour
     private void Start()
     {
         SetGameEnabled(false);
+
+        if (_backgroundMusic != null)
+        {
+            _musicSource = gameObject.AddComponent<AudioSource>();
+            _musicSource.clip = _backgroundMusic;
+            _musicSource.loop = true;
+            _musicSource.volume = _musicVolume;
+            _musicSource.playOnAwake = false;
+            _musicSource.Play();
+        }
 
         // Tell the HUD what the required items are.
         List<GameObject> items = new List<GameObject>(_requiredItems);

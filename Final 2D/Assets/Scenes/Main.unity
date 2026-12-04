@@ -793,7 +793,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidbody: {fileID: 186705533}
-  _explosionVfxPrefab: {fileID: 0}
+  _explosionVfxPrefab: {fileID: 100000, guid: 4e50f06b953a463c8d7a3fc6ddbf428c, type: 3}
   _rarity: 0
 --- !u!212 &186705535
 SpriteRenderer:
@@ -1753,6 +1753,8 @@ MonoBehaviour:
   _gameOverUI: {fileID: 1060814027}
   _player: {fileID: 629295612}
   _maxTimeSeconds: 30
+  _backgroundMusic: {fileID: 8300000, guid: b471a32418be3411a879a800b02b0577, type: 3}
+  _musicVolume: 0.35
   _requiredItems:
   - {fileID: 270044467}
   - {fileID: 186705530}
@@ -1819,7 +1821,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidbody: {fileID: 270044471}
-  _explosionVfxPrefab: {fileID: 0}
+  _explosionVfxPrefab: {fileID: 100000, guid: 4e50f06b953a463c8d7a3fc6ddbf428c, type: 3}
   _rarity: 0
 --- !u!61 &270044470
 BoxCollider2D:
@@ -5088,7 +5090,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidbody: {fileID: 1000187455}
-  _explosionVfxPrefab: {fileID: 0}
+  _explosionVfxPrefab: {fileID: 100000, guid: 4e50f06b953a463c8d7a3fc6ddbf428c, type: 3}
   _rarity: 0
 --- !u!61 &1000187454
 BoxCollider2D:
@@ -5373,8 +5375,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidbody: {fileID: 1076757612}
-  _explosionVfxPrefab: {fileID: 0}
-  _rarity: 0
+  _explosionVfxPrefab: {fileID: 100000, guid: 4e50f06b953a463c8d7a3fc6ddbf428c, type: 3}
+  _rarity: 2
 --- !u!50 &1076757612
 Rigidbody2D:
   serializedVersion: 5
@@ -5830,8 +5832,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidbody: {fileID: 1486233750}
-  _explosionVfxPrefab: {fileID: 0}
-  _rarity: 0
+  _explosionVfxPrefab: {fileID: 100000, guid: 4e50f06b953a463c8d7a3fc6ddbf428c, type: 3}
+  _rarity: 2
 --- !u!50 &1486233750
 Rigidbody2D:
   serializedVersion: 5
@@ -6931,8 +6933,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidbody: {fileID: 1977023836}
-  _explosionVfxPrefab: {fileID: 0}
-  _rarity: 0
+  _explosionVfxPrefab: {fileID: 100000, guid: 4e50f06b953a463c8d7a3fc6ddbf428c, type: 3}
+  _rarity: 1
 --- !u!212 &1977023838
 SpriteRenderer:
   serializedVersion: 3
@@ -7205,8 +7207,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidbody: {fileID: 2044966950}
-  _explosionVfxPrefab: {fileID: 0}
-  _rarity: 0
+  _explosionVfxPrefab: {fileID: 100000, guid: 4e50f06b953a463c8d7a3fc6ddbf428c, type: 3}
+  _rarity: 1
 --- !u!212 &2044966953
 SpriteRenderer:
   serializedVersion: 3

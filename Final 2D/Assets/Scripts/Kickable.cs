@@ -27,11 +27,11 @@ public class Kickable : MonoBehaviour
     // ------------------------------------------------------------------------
     public void Kick(Vector3 force)
     {
-        // Set the 'was kicked' flag.
+        if (_wasKicked || _gameController == null || _rigidbody == null)
+        {
+            return;
+        }
 
-        // Add the input force to the rigidbody to make the item fly.
-
-        // Let the GameController know this object was kicked.
         _wasKicked = true;
         _rigidbody.AddForce(force, ForceMode2D.Impulse);
         _gameController.Kicked(gameObject, _rarity);
@@ -40,7 +40,6 @@ public class Kickable : MonoBehaviour
     // ------------------------------------------------------------------------
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        // If this object was kicked, explode.
         if (_wasKicked)
         {
             Explode();
@@ -50,10 +49,11 @@ public class Kickable : MonoBehaviour
     // ------------------------------------------------------------------------
     private void Explode()
     {
-        // Create the explosion VFX.
-
-        // Destroy this item.
-        Instantiate(_explosionVfxPrefab, transform.position, Quaternion.identity);
+        _wasKicked = false;
+        if (_explosionVfxPrefab != null)
+        {
+            Instantiate(_explosionVfxPrefab, transform.position, Quaternion.identity);
+        }
         Destroy(gameObject);
     }
 }

@@ -4,7 +4,9 @@
 One technical problem I had was getting my player to stop falling through the ground. I checked the Rigidbody2D and Collider2D components on my player and ground and tried adjusting the collision settings in Unity. I also checked my Tilemap Collider 2D. I tried different settings to figure out what was causing the problem. This taught me to check both the components in Unity and my code when debugging.
 
 ### Milestone 2
-TODO.
+One technical problem I encountered was that the game-over screen did not display correctly in my itch.io build, even though it worked in the Unity Editor. I checked the `GameOverUI` component in my `Main` scene and found that the score text objects needed to be assigned correctly in the Inspector. I then checked the `Activate` method to make sure it updated the common, uncommon, rare, and total score text when the game ended.
+
+After correcting the UI references, I reopened the project in Unity and confirmed that there were no errors in the Editor. This helped me understand that a game can behave differently in a WebGL build than it does in the Editor, so I need to check both the Inspector references and the final build when debugging UI problems.
 
 ## Playtesting Reports
 ### Milestone 1
