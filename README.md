@@ -20,10 +20,12 @@ I enjoyed the colorful room and clear HUD; the timer ran down to zero and the en
 
 ### Milestone 2
 #### Report 1
-TODO.
+https://tra1026.itch.io/final2d-milestone2
+I really liked the scene design. The environment looked great and made the game enjoyable to play. The overall experience felt polished, and I did not run into any major problems.
 
 #### Report 2
-TODO.
+https://lapizz.itch.io/final-2d-milestone-2
+I really liked the UI. It looked cute and fit the game’s style well. The layout was clear and made the game enjoyable to play.
 
 ## Open-Source Assets
 - [Interior sprites](https://rcpstd.itch.io/interior-tileset-asset-pack-16x16)
